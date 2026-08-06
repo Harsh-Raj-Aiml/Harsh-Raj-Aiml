@@ -2,7 +2,7 @@
 
 ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=AI%2FML+%7C+DataAnalyist+%7C+UI/UX;Student+%40+Bharti+College;Building+cool+stuff+with+Python+%26+C)
 
-<img src="https://neofetch-profile.vercel.app/api?username=Harsh-Raj-Aiml&theme=dark&show_icons=true" width="800" />
+<img src="https://neofetch-profile.vercel.app/api?username=Harsh-Raj-Aiml&theme=dark&show_icons=true&v=2" width="800" />
 
 ```ansi
 guest@Harsh-Raj-Aiml ~ % whoami
